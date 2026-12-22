@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kaizen_snow">#eceff4</color>
+    <color name="kaizen_slate">#3b4252</color>
+    <color name="kaizen_cyan">#88c0d0</color>
+    <color name="kaizen_green">#a3be8c</color>
+</resources>
